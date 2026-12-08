@@ -11,4 +11,3 @@ def divide(a, b):
     if b == 0:
         raise ValueError("ห้ามหารด้วยศูนย์")
     return a / b
-
